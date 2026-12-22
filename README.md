@@ -47,3 +47,28 @@
 
 ![Скриншот yanrobot — конструктор комнат и решатель](screenshot/2026-12-22_16-34-42.png)
 
+
+---
+
+## Дисклеймер / Disclaimer
+
+**RU.** Этот проект — самостоятельная учебно‑практическая разработка и **не** является
+официальным продуктом, партнёрством или одобрённым решением компании «Яндекс» или
+«Яндекс.Учебник». Формат команд (`move_up`, `move_down`, `move_left`, `move_right`,
+`fill_cell`, блок `Повторить N раз`) использован исключительно для совместимости
+ответов с типичным школьным тренажёром по алгоритмике, чтобы результат можно было
+перенести в визуальный редактор задач. «Яндекс» и «Яндекс.Учебник» — товарные знаки
+соответствующих правообладателей; они упоминаются здесь только как указание на
+совместимый формат, без намерения выдать проект за официальный. Внутреннее имя файла
+`yanrobot` — техническое обозначение автора, а не бренд правообладателя.
+
+**EN.** This project is an independent educational/practical development and is **not**
+an official product, partnership, or endorsed solution of Yandex or Yandex.Uchebnik.
+The command format (`move_up`, `move_down`, `move_left`, `move_right`, `fill_cell`,
+the `Repeat N times` block) is used solely for compatibility with a typical school
+algorithm trainer, so the generated program can be transferred into the visual task
+editor. “Yandex” and “Yandex.Uchebnik” are trademarks of their respective owners and
+are mentioned here only to indicate a compatible format, not to imply that this project
+is official. The internal filename `yanrobot` is the author’s technical label, not a
+trademark of the rights holder.
+
